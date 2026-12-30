@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 36" width="640" height="36" role="img" aria-label="">
+<defs><linearGradient id="p"><stop stop-color="#6f7a7d"/><stop offset=".4" stop-color="#b9c2c4"/><stop offset="1" stop-color="#6f7a7d"/></linearGradient></defs>
+<path fill="url(#p)" d="M313.0 0h14v36h-14z"/>
+
+</svg>
